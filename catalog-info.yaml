@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sample-react-2
+  description: sample-react
+  annotations:
+    github.com/project-slug: hymdall/sample-react-2
+    backstage.io/techdocs-ref: dir:.
+  links:
+    - url: http://10.20.202.118:30080/sample-react-2
+      title: Deployment
+      icon: dashboard
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/engineering
